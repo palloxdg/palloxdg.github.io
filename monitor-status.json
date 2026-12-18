@@ -1,7 +1,7 @@
 {
   "overall": "ok",
-  "checkedAt": "2026-12-17T23:28:48Z",
-  "checkedAtHuman": "2026-12-17 23:28 UTC",
+  "checkedAt": "2026-12-18T14:49:07Z",
+  "checkedAtHuman": "2026-12-18 14:49 UTC",
   "fluxeeVersion": "5.1.0",
   "fluxeeStatus": "ok",
   "checks": [
@@ -9,19 +9,19 @@
       "name": "Fansly Website",
       "status": "ok",
       "code": 200,
-      "ms": 56
+      "ms": 142
     },
     {
       "name": "Fansly API",
       "status": "ok",
       "code": 404,
-      "ms": 221
+      "ms": 307
     },
     {
       "name": "GitHub Status",
       "status": "ok",
       "code": 200,
-      "ms": 199
+      "ms": 375
     }
   ]
 }
